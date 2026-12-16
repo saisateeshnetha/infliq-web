@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --color-brand: #5f03ff;
+  --color-brand-pressed: #4900cc;
+  --color-brand-subtle: #f2eefd;
+}
+
+:root {
+  --surface-canvas: #f7f7fa;
+  --surface-default: #ffffff;
+  --surface-subtle: #efefef;
+  --surface-raised: #ffffff;
+  --surface-nav: #ffffff;
+  --text-primary: #000000;
+  --text-secondary: #595959;
+  --text-muted: #8a8a8a;
+  --border-default: #e4e4ec;
+  --brand-primary: #5f03ff;
+  --brand-subtle: #f2eefd;
+  --brand-link: #5f03ff;
+}
+
+.dark {
+  --surface-canvas: #0b0f1a;
+  --surface-default: #0b0f1a;
+  --surface-subtle: #111827;
+  --surface-raised: #1e293b;
+  --surface-nav: #0f172a;
+  --text-primary: #f8fafc;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --border-default: #263145;
+  --brand-primary: #5f03ff;
+  --brand-subtle: rgba(95, 3, 255, 0.16);
+  --brand-link: #a78bfa;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbars cleanly for horizontal strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
