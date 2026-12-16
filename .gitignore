@@ -27,3 +27,7 @@ package.json
 package-lock.json
 .eslintcache
 debug.log
+
+node_modules
+dist
+.env
